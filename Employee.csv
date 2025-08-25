@@ -1,0 +1,11 @@
+employee_id,employee_name,phone_number,employee_behaviour,department_id
+1,Madan,1245,Good,1
+2,Mohan,5252,Good,5
+3,Keshav,8565,Average,1
+4,Dev,65858,Poor,3
+5,Shyam,85685,Poor,4
+6,Nandan,25632,Average,2
+7,Sanjay,85858,Good,5
+8,Megha,89878,Average,2
+9,Neetu,2322,Poor,3
+10,Vijay,87848,Good,5
